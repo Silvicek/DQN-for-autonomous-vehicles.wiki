@@ -35,12 +35,13 @@ https://gym.openai.com/ => Box2D, MuJoCo
 ### Notes
 
 * what is the overall goal of the simple simulation?
-	* is there a reason to use a robotics simulator? (dynamics should be similar to GYM)
+	* is there a reason to use a robotics simulator? (dynamics should be similar in GYM)
 * discrete DQN too slow?
 * continuous DQN too fragile?
 * discrete makes sense in long run? (forward + turn)
 * RNNs necessary for going around an obstacle?
-	* neural turing machines? attention models?
+	* neural turing machines? https://arxiv.org/abs/1410.5401 (is this even usable?)
+	* simpler - multiple inputs over time
 
 * following trajectories/desired location?
 	* if location -> RNNs necessary (?)
