@@ -49,6 +49,7 @@ https://gym.openai.com/ => Box2D, MuJoCo
 	* how is this checked on the physical robot?
 
 * more physical models? -> asynchronous is beneficial
+* changing environment during simulation? (could be solved by multiple agents)
 
 
 **************
