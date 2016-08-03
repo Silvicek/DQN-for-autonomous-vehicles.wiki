@@ -21,7 +21,7 @@
 ## TODO list
 	* DDDQN with GRU's (+ input reward?)
 	* force driven simulation (?)
-	* enable server runs
+	* enable server runs -> email
 ------------------------------
 ### 2.8.2016
 	* attempted metacentrum runs, fails because of pygame -> leads to missing C libraries (solvable without root?)
@@ -31,6 +31,7 @@
 ### 3.8.2016
 	* enabled video recording
 	* fixed target creation + reward function
-
+	* pygame still not working 
+	* more tests
 
 
