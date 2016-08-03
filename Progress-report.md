@@ -2,7 +2,7 @@ So far tested:
 
 ## Task: go forward and evade obstacles
 
-* **basic DQN**
+* **DQN**
 	* unsatisfactory results
 
 * **DDPG with prioritized replay** 
@@ -14,8 +14,10 @@ So far tested:
 ## Task: hit a target
 
 * **DDDQN** with pseudo RNN 
-	* looks the best so far
+	* it's necessary to provide feedback and reward history to the network
+	* before adding full RNNs, i tried a simple NN with reward and action history to the state description
+	* this enables the net to locate the target, see https://youtu.be/h1B5fKoQPzI (because of a reward function error, it's more beneficial for the agent to do a few 'laps' before hitting the target - this should be easily fixed)
 
-https://youtu.be/h1B5fKoQPzI
+
 ------------------------------
 ## TODO list
