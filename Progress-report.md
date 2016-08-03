@@ -1,5 +1,3 @@
-So far tested:
-
 ## Task: go forward and evade obstacles
 
 * **DQN**
@@ -21,3 +19,18 @@ So far tested:
 
 ------------------------------
 ## TODO list
+	* DDDQN with GRU's (+ input reward?)
+	* force driven simulation (?)
+	* enable server runs
+------------------------------
+### 2.8.2016
+	* attempted metacentrum runs, fails because of pygame -> leads to missing C libraries (solvable without root?)
+	* created the hit target task (in branch gym/target)
+	* testing old and new tasks with larger nets
+
+### 3.8.2016
+	* enabled video recording
+	* fixed target creation + reward function
+
+
+
