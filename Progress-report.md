@@ -34,4 +34,11 @@
 	* pygame still not working 
 	* more tests
 
+### 4.8.2016
+	* tests
+	* still resolving server runs
 
+### 5.8.2016
+	* fixed model saves
+	* angle added to the state description -> learning successful
+	* testing with obstacles
