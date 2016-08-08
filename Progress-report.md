@@ -42,3 +42,7 @@
 	* fixed model saves
 	* angle added to the state description -> learning successful
 	* testing with obstacles
+
+### 7.8.2016
+	* fixed reproducibility - due to some unknown error, npy weights acted differently after loading from file
+	* testing with obstacles, results can be seen at https://youtu.be/4ysFSQnfYV0
