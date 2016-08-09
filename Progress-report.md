@@ -45,3 +45,5 @@
 ### 7.8.2016
 	* fixed reproducibility - due to some unknown error, npy weights acted differently after loading from file
 	* testing with obstacles, results can be seen at https://youtu.be/4ysFSQnfYV0
+### 8.8.2016
+	* LSTM instead of pseudo RNNs - in branch DQN-.../rnn
