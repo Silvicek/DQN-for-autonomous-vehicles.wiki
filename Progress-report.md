@@ -47,3 +47,8 @@
 	* testing with obstacles, results can be seen at https://youtu.be/4ysFSQnfYV0
 ### 8.8.2016
 	* LSTM instead of pseudo RNNs - in branch DQN-.../rnn
+### 9.8.2016
+	* both rnn/dense available from the same script, merged in master
+	* network creation from arguments
+	* metacentrum finaly working
+	* running meta tests
