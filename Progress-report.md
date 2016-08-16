@@ -52,3 +52,9 @@
 	* network creation from arguments
 	* metacentrum finaly working
 	* running meta tests
+### 10.8.2016
+	* setting up more meta tests
+### 14.+15.8.+16.8.
+	* more testing (network parameters, rewards, episode changes) -> still not enough
+	* figuring out reproducibility -> the system needs randomization even for target network (?!)
+	* reading papers
