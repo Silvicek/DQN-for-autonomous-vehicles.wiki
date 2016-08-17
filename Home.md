@@ -24,6 +24,17 @@ http://arxiv.org/pdf/1504.00702v4.pdf
 ##### Benchmarking Deep Reinforcement Learning for Continuous Control ==> TNPG+TRPO
 https://arxiv.org/abs/1604.06778
 
+##### More papers:
+https://arxiv.org/abs/1505.00521
+http://arxiv.org/abs/1602.07764
+https://arxiv.org/pdf/1608.03824v1.pdf
+https://arxiv.org/abs/1608.03694
+https://arxiv.org/abs/1608.02732
+https://arxiv.org/abs/1608.02731
+https://arxiv.org/abs/1608.02292
+https://arxiv.org/abs/1607.07939
+https://arxiv.org/abs/1607.07086
+
 ### TOOLS
 Theano/Tensorflow ~ Keras
 
