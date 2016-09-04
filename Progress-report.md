@@ -58,3 +58,15 @@
 	* more testing (network parameters, rewards, episode changes) -> still not enough
 	* figuring out reproducibility -> the system needs randomization even for target network (?!)
 	* reading papers
+
+### 17.8.-2.9.
+	* researching and implementing exploration techniques
+	* implementing prioritized exp. replay
+	* more testing including brute-force parameter search
+
+### 3.9.
+	* reworking the brute-force tests to run on more CPUs
+
+### 4.9.
+	* figuring out run ireproducability across multiple machines (training performs much worse on meta)
+
