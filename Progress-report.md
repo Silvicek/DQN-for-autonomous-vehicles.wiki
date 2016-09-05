@@ -69,4 +69,7 @@
 
 ### 4.9.
 	* figuring out run ireproducability across multiple machines (training performs much worse on meta)
+	* figured out, retrained - this time ok results
+### 5.9.
+	* testing with collisions not ending the episode -> no meaningful results
 
