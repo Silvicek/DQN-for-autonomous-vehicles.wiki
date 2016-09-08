@@ -73,3 +73,6 @@
 ### 5.9.
 	* testing with collisions not ending the episode -> no meaningful results
 
+### 7.9.
+	* creating the evolution runs -> succesfully created using the DEAP framework
+	* multiple CPU runs is problematic on meta -> dealing with that
