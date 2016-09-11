@@ -76,3 +76,7 @@
 ### 7.9.
 	* creating the evolution runs -> succesfully created using the DEAP framework
 	* multiple CPU runs is problematic on meta -> dealing with that
+### 7.-9.9.
+	* constant emails with meta -> the scoop modul isnt working
+### 10.9.
+	* implementing 'value based exploration' + fixes (?)
