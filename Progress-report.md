@@ -80,3 +80,6 @@
 	* constant emails with meta -> the scoop modul isnt working
 ### 10.9.
 	* implementing 'value based exploration' + fixes (?)
+
+### 11.9.
+	* fixed major issues with the ACar environment, performance went up
