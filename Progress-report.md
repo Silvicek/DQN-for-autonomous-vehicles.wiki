@@ -81,5 +81,9 @@
 ### 10.9.
 	* implementing 'value based exploration' + fixes (?)
 
-### 11.9.
+### 11.9. + 12.9.
 	* fixed major issues with the ACar environment, performance went up
+### 13.9.
+	* finished 'value based exploration' + fixes (?)
+### 13.9.
+	* evolution finally fixed on meta, running tests
