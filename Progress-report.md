@@ -87,3 +87,7 @@
 	* finished 'value based exploration'
 ### 13.9.
 	* evolution finally fixed on meta, running tests
+### 19.9.
+	* fixing evolution + running larger evo runs
+### 20.+21.9.
+	* implementing astar as a reward condition
