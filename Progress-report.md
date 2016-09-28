@@ -91,3 +91,7 @@
 	* fixing evolution + running larger evo runs
 ### 20.+21.9.
 	* implementing astar as a reward condition
+
+### 27.+28.9.
+	* debugging exploration techniques -> score rose to 90%
+	* various tests, found good training settings -> score rose to 99%
