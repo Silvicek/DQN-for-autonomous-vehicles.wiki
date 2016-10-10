@@ -85,7 +85,7 @@
 	* fixed major issues with the ACar environment, performance went up
 ### 13.9.
 	* finished 'value based exploration'
-### 13.9.
+### 14.9.
 	* evolution finally fixed on meta, running tests
 ### 19.9.
 	* fixing evolution + running larger evo runs
@@ -95,3 +95,5 @@
 ### 27.+28.9.
 	* debugging exploration techniques -> score rose to 90%
 	* various tests, found good training settings -> score rose to 99%
+### 30.9.
+	* creating and testing new maze environment
